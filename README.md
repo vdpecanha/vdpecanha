@@ -39,7 +39,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="assets/cases-celular.svg" />
-  <img src="assets/cases.svg" width="100%" alt="Cases: Campus Consciente, GAVS-6, Mackenzie" />
+  <img src="assets/cases.svg" width="100%" alt="Cases: Campus Consciente, GAVS-6, Mackensina" />
 </picture>
 
 </div>
